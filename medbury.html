@@ -4,9 +4,9 @@
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Build Studio | Sites, campaigns, and courses for creators</title>
-<meta name="description" content="Productized builds for creators and solopreneurs. A website, a campaign, or a course: built in days, priced flat, you own everything.">
-<meta property="og:title" content="A website, a campaign, or a course. Built in days. Priced flat.">
+<title>The Build Studio | Websites for creators and solopreneurs</title>
+<meta name="description" content="Websites for creators and solopreneurs: built in days, priced flat, you own everything.">
+<meta property="og:title" content="Your website. Built in days. Priced flat.">
 <meta property="og:description" content="Productized builds for creators and solopreneurs. No retainers, no hourly meters, no scope creep.">
 <meta property="og:image" content="https://creator-build-studio.netlify.app/assets/og.png">
 <meta property="og:type" content="website">
@@ -127,6 +127,8 @@
   .tier p{font-size:14px;color:var(--soft);margin-top:5px}
   .tier-was{font-size:15px;font-weight:700;color:var(--soft);text-decoration:line-through;text-decoration-color:var(--ink);text-decoration-thickness:2px}
   .sticker{align-self:center;display:inline-block;background:var(--pop);color:var(--ink);font-family:"Spline Sans Mono",monospace;font-size:12px;font-weight:700;letter-spacing:-.04em;text-transform:uppercase;line-height:1.1;padding:2px 4px;border:1.5px dashed var(--ink);border-radius:4px;box-shadow:2px 2px 0 var(--ink);white-space:nowrap}
+  .offers.solo{grid-template-columns:1fr}
+  @media(min-width:820px){.offers.solo .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px}.offers.solo .tier{border-bottom:0;border-left:1px dashed var(--line);padding:6px 0 6px 22px}.offers.solo .tier:first-child{border-left:0;padding-left:0}.offers.solo .offer .btn{align-self:flex-start}}
   .tier-break{flex-basis:100%;height:0}
   .tier p b{color:var(--ink);font-weight:600}
 
@@ -187,8 +189,8 @@
   </nav>
 
   <header>
-    <h1>A website, a campaign, or a course. <em>Built in days.</em> Priced flat.</h1>
-    <p class="lede">Productized builds for creators and solopreneurs. <b>No agency retainers, no hourly meters, no scope creep.</b> You see the price, you pick the package, you get the thing. Everything we make is yours: the code, the files, the accounts.</p>
+    <h1>Your website. <em>Built in days.</em> Priced flat.</h1>
+    <p class="lede">Websites for creators and solopreneurs. <b>No agency retainers, no hourly meters, no scope creep.</b> You see the price, you pick the package, you get the thing. Everything we make is yours: the code, the files, the accounts.</p>
     <div class="hero-cta">
       <a class="btn" href="#offers">See the packages</a>
       <a class="btn ghost" href="mailto:hello@gobuild.studio?subject=Creator%20build%20inquiry%20(via%20Medbury)">Start a build</a>
@@ -212,15 +214,15 @@
 <div class="wrap">
   <section id="offers">
     <div class="eyebrow">The packages</div>
-    <h2>Three things we build. Nothing vague.</h2>
+    <h2>Three websites. Nothing vague.</h2>
     <p class="sub">Every package is a fixed deliverable at a fixed price on a fixed timeline. If you need something that isn't on this page, we are probably not your studio, and we will tell you so for free.</p>
 
-    <div class="offers">
+    <div class="offers solo">
       <article class="offer feature">
-        <span class="tag">01 &middot; Websites</span>
+        <span class="tag">Websites</span>
         <h3>Your site, done right</h3>
-        <div class="turn">Three steps, and how fast each goes live. Start anywhere.</div>
-        <div class="perk">Medbury readers: 10% off Signature and Storefront through Nov 27</div>
+        <div class="turn">Three tiers, and how fast each goes live. Start anywhere.</div>
+        <div class="perk">Medbury readers: 10% off Signature and Storefront</div>
         <div class="tiers">
           <div class="tier">
             <div class="tier-top">
@@ -251,37 +253,9 @@
         <div class="addon"><b>Keep It Fresh, $50/mo:</b> text me an edit, wake up to the change. Covers copy, photos, links and prices. New sections or features get quoted separately.</div>
         <a class="btn" href="mailto:hello@gobuild.studio?subject=Website%20build%20inquiry%20(via%20Medbury)">Build my site</a>
       </article>
-
-      <article class="offer">
-        <span class="tag">02 &middot; Campaigns</span>
-        <h3>Scroll-stopping creative</h3>
-        <div class="price">$900 <small>per campaign pack</small></div>
-        <div class="turn">Delivered in 1 week</div>
-        <ul>
-          <li><b>12 finished assets:</b> 8 statics + 4 motion pieces</li>
-          <li>Sized and exported for every placement: feed, story, reel cover, ad-ready</li>
-          <li>On-brand system, not one-off graphics: reusable templates included</li>
-          <li>One revision round on the full pack</li>
-        </ul>
-        <a class="btn" href="mailto:hello@gobuild.studio?subject=Campaign%20pack%20inquiry%20(via%20Medbury)">Book a pack</a>
-      </article>
-
-      <article class="offer">
-        <span class="tag">03 &middot; Courses</span>
-        <h3>Your course, constructed</h3>
-        <div class="price">$2,500 <small>flat</small></div>
-        <div class="turn">Ready to sell in 3 weeks</div>
-        <ul>
-          <li>Curriculum structured <b>from your existing content</b>: no blank page</li>
-          <li>Course landing page + checkout, wired and tested</li>
-          <li>Module one fully produced with you as the template for the rest</li>
-          <li>Launch email sequence drafted for your list</li>
-        </ul>
-        <a class="btn" href="mailto:hello@gobuild.studio?subject=Course%20build%20inquiry%20(via%20Medbury)">Build my course</a>
-      </article>
     </div>
 
-    <p class="aside">Something else in mind? If it's close to one of these, we'll scope it on a call. If it isn't, <b>I'll tell you honestly and point you to someone better.</b></p>
+    <p class="aside">Something else in mind, like campaign creative or a course? If it's close, we'll scope it on a call. If it isn't, <b>I'll tell you honestly and point you to someone better.</b></p>
   </section>
 
   <section>
@@ -301,7 +275,7 @@
       <div class="step">
         <span class="n">STEP 03</span>
         <h3>Delivered in days</h3>
-        <p>Sites in 1 to 2 weeks, campaign packs in 1, courses in 3. You review, we polish, it ships.</p>
+        <p>Sites in 1 to 3 weeks, depending on the tier. You review, we polish, it ships.</p>
       </div>
     </div>
   </section>
