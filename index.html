@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Build Studio</title>
-<meta name="description" content="The Build Studio. Get in touch: hello@gobuild.studio">
+<meta name="description" content="The Build Studio: websites, storefronts, campaigns, courses, brand deals, communities.">
 <meta property="og:title" content="The Build Studio">
-<meta property="og:description" content="Get in touch: hello@gobuild.studio">
+<meta property="og:description" content="Websites, storefronts, campaigns, courses, brand deals, communities.">
 <meta property="og:image" content="https://gobuild.studio/assets/og-min.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,20 +19,29 @@
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{height:100%}
   body{background:var(--bg);color:var(--ink);font-family:"Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:24px 16px;text-align:center}
-  h1{font-weight:900;font-size:clamp(40px,9vw,96px);letter-spacing:-.04em;line-height:1}
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:24px 16px;text-align:center}
+  .ring{position:relative;width:min(88vw,600px);aspect-ratio:1;overflow:hidden;border-radius:50%}
+  .ring svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 60s linear infinite}
+  .ring text{font-family:"Spline Sans Mono",monospace;font-size:24px;letter-spacing:.1em;fill:var(--soft);text-transform:uppercase}
+  .ring .dot{fill:var(--green)}
+  h1{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:calc(min(88vw,600px) * .085);letter-spacing:-.04em;line-height:1}
   h1 span{color:var(--green)}
+  @keyframes spin{to{transform:rotate(360deg)}}
   a{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);
     font-weight:500;font-size:16px;text-decoration:none;transition:transform .15s ease}
   a:hover{transform:translateY(-2px)}
   a:focus-visible{outline:3px solid var(--green);outline-offset:4px}
-  p{font-family:"Spline Sans Mono",monospace;font-size:13px;color:var(--soft)}
-  @media(prefers-reduced-motion:reduce){a{transition:none}}
+  @media(prefers-reduced-motion:reduce){a{transition:none}.ring svg{animation:none}}
 </style>
 </head>
 <body>
-  <h1>the build studio<span>.</span></h1>
+  <div class="ring">
+    <svg viewBox="0 0 600 600" role="img" aria-label="What we build: websites, storefronts, campaigns, courses, brand deals, communities">
+      <defs><path id="c" d="M300,300 m-262,0 a262,262 0 1,1 524,0 a262,262 0 1,1 -524,0"/></defs>
+      <text aria-hidden="true"><textPath href="#c" textLength="1640" lengthAdjust="spacing">Websites<tspan class="dot"> ✦ </tspan>Storefronts<tspan class="dot"> ✦ </tspan>Campaigns<tspan class="dot"> ✦ </tspan>Courses<tspan class="dot"> ✦ </tspan>Brand deals<tspan class="dot"> ✦ </tspan>Communities<tspan class="dot"> ✦ </tspan></textPath></text>
+    </svg>
+    <h1>the build studio<span>.</span></h1>
+  </div>
   <a href="mailto:hello@gobuild.studio?subject=Hello">Contact us</a>
-  <p>hello@gobuild.studio</p>
 </body>
 </html>
