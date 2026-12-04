@@ -29,10 +29,12 @@
   .car span{position:absolute;left:0;top:0;transform:translate(-50%,-50%);white-space:nowrap;font-family:"Spline Sans Mono",monospace;text-transform:uppercase;
     font-size:max(12px,calc(var(--W) * .023));letter-spacing:.08em;padding:.6em 1.1em;border-radius:999px;border:1.5px solid var(--ink);
     background:#fff;color:var(--ink);box-shadow:0 3px 0 var(--ink)}
-  .car:nth-child(2) span{background:#F1F7CF}
-  .car:nth-child(3) span{background:#E3EDE5}
-  .car:nth-child(4) span{background:#F8FBE6}
-  .car:nth-child(5) span{background:#D6E5DA}
+  .car:nth-child(1) span{background:var(--ink);color:var(--bg)}
+  .car:nth-child(2) span{background:var(--pop)}
+  .car:nth-child(3) span{background:var(--green);color:var(--bg);border-color:var(--ink)}
+  .car:nth-child(4) span{background:#fff}
+  .car:nth-child(5) span{background:#A9D3B2}
+  .rim{position:absolute;left:50%;top:50%;border:1.5px dashed #cfc8b8;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
   @media(max-width:520px){.ring{aspect-ratio:1/1.05}.car span{padding:.45em .7em;letter-spacing:.03em}.ring h1{font-size:calc(var(--W) * .095);line-height:.95}.ring h1 .br{display:block}.tagline{max-width:10em;line-height:1.35}}
   .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
   .tagline{font-family:"Spline Sans Mono",monospace;font-size:max(12px,calc(min(88vw,600px) * .023));color:var(--soft);letter-spacing:.02em}
@@ -48,6 +50,7 @@
 </head>
 <body>
   <div class="ring" id="ring" role="img" aria-label="What we build: websites, storefronts, campaigns, courses, brand deals">
+    <div class="rim" id="rim"></div>
     <div class="wheel" aria-hidden="true"><div class="car"><i><span>Websites</span></i></div><div class="car"><i><span>Storefronts</span></i></div><div class="car"><i><span>Campaigns</span></i></div><div class="car"><i><span>Courses</span></i></div><div class="car"><i><span>Brand deals</span></i></div></div>
     <div class="mid"><h1>the build <span class="br"></span>studio<span>.</span></h1><p class="tagline">for solopreneurs + creators</p></div>
   </div>
@@ -59,6 +62,7 @@
   function frame(now){
     var w=ring.clientWidth, h=ring.clientHeight, narrow=w<460;
     var rx=w*(narrow?.40:.46), ry=h*(narrow?.42:.42);
+    var rim=document.getElementById("rim"); rim.style.width=2*rx+"px"; rim.style.height=2*ry+"px";
     var base=still?0:(now-t0)/60000*2*Math.PI;
     cars.forEach(function(c,i){var a=-Math.PI/2+base+i*2*Math.PI/cars.length;
       c.style.transform="translate("+(rx*Math.cos(a)).toFixed(1)+"px,"+(ry*Math.sin(a)).toFixed(1)+"px)";});
