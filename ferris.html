@@ -21,7 +21,7 @@
   html,body{height:100%;overflow-x:clip}
   body{background:var(--bg);color:var(--ink);font-family:"Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:24px 16px;text-align:center}
-  .ring{position:relative;width:min(88vw,600px);aspect-ratio:1;--W:min(88vw,600px);--R:calc(var(--W) * .40)}
+  .ring{position:relative;width:min(88vw,600px);aspect-ratio:1;--W:min(88vw,600px);--R:calc(var(--W) * .46)}
   .rim{position:absolute;inset:calc(50% - var(--R));border:1.5px dashed var(--line,#dcd6c8);border-radius:50%}
   .wheel{position:absolute;left:50%;top:50%;width:0;height:0;animation:spin 60s linear infinite}
   .car{position:absolute;left:0;top:0;width:0;height:0;transform:rotate(var(--a)) translateX(var(--R)) rotate(calc(-1 * var(--a)))}
@@ -29,9 +29,10 @@
   .car span{position:absolute;left:0;top:0;transform:translate(-50%,-50%);white-space:nowrap;font-family:"Spline Sans Mono",monospace;text-transform:uppercase;
     font-size:max(12px,calc(var(--W) * .023));letter-spacing:.08em;padding:.6em 1.1em;border-radius:999px;border:1.5px solid var(--ink);
     background:#fff;color:var(--ink);box-shadow:0 3px 0 var(--ink)}
-  .car:nth-child(2) span{background:var(--pop)}
-  .car:nth-child(4) span{background:#e4ede6;color:var(--green);border-color:var(--green);box-shadow:0 3px 0 var(--green)}
-  @media(max-width:520px){.ring{--R:calc(var(--W) * .37)}.car span{padding:.5em .8em;letter-spacing:.04em}.ring h1{font-size:calc(var(--W) * .06)}}
+  .car:nth-child(2) span{background:#F1F7CF}
+  .car:nth-child(3) span{background:#E3EDE5}
+  .car:nth-child(4) span{background:#EFE6D5}
+  @media(max-width:520px){.ring{--R:calc(var(--W) * .37)}.car span{padding:.5em .8em;letter-spacing:.04em}.ring h1{font-size:calc(var(--W) * .055)}}
   .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
   .tagline{font-family:"Spline Sans Mono",monospace;font-size:max(12px,calc(min(88vw,600px) * .023));color:var(--soft);letter-spacing:.02em}
   h1{font-weight:900;font-size:calc(min(88vw,600px) * .075);letter-spacing:-.04em;line-height:1}
@@ -46,7 +47,6 @@
 </head>
 <body>
   <div class="ring" role="img" aria-label="What we build: websites, storefronts, campaigns, courses, brand deals">
-    <div class="rim"></div>
     <div class="wheel" aria-hidden="true"><div class="car" style="--a:-90deg"><i><span>Websites</span></i></div><div class="car" style="--a:-18deg"><i><span>Storefronts</span></i></div><div class="car" style="--a:54deg"><i><span>Campaigns</span></i></div><div class="car" style="--a:126deg"><i><span>Courses</span></i></div><div class="car" style="--a:198deg"><i><span>Brand deals</span></i></div></div>
     <div class="mid"><h1>the build studio<span>.</span></h1><p class="tagline">for solopreneurs + creators</p></div>
   </div>
