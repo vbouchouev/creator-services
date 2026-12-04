@@ -4,10 +4,10 @@
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Build Studio | Websites for creators and solopreneurs</title>
-<meta name="description" content="Websites for creators and solopreneurs: built in days, priced flat, you own everything.">
+<title>The Build Studio | Websites for solopreneurs and creators</title>
+<meta name="description" content="Websites for solopreneurs and creators: built in days, priced flat, you own everything.">
 <meta property="og:title" content="Your website. Built in days. Priced flat.">
-<meta property="og:description" content="Productized builds for creators and solopreneurs. No retainers, no hourly meters, no scope creep.">
+<meta property="og:description" content="Productized builds for solopreneurs and creators. No retainers, no hourly meters, no scope creep.">
 <meta property="og:image" content="https://creator-build-studio.netlify.app/assets/og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -128,7 +128,15 @@
   .tier-was{font-size:15px;font-weight:700;color:var(--soft);text-decoration:line-through;text-decoration-color:var(--ink);text-decoration-thickness:2px}
   .sticker{align-self:center;display:inline-block;background:var(--pop);color:var(--ink);font-family:"Spline Sans Mono",monospace;font-size:12px;font-weight:700;letter-spacing:-.04em;text-transform:uppercase;line-height:1.1;padding:2px 4px;border:1.5px dashed var(--ink);border-radius:4px;box-shadow:2px 2px 0 var(--ink);white-space:nowrap}
   .offers.solo{grid-template-columns:1fr}
-  @media(min-width:820px){.offers.solo .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px}.offers.solo .tier{border-bottom:0;border-left:1px dashed var(--line);padding:6px 0 6px 22px}.offers.solo .tier:first-child{border-left:0;padding-left:0}.offers.solo .offer .btn{align-self:flex-start}}
+  .offers.solo .tiers{display:grid;gap:12px;margin:16px 0 18px}
+  .offers.solo .tier{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 20px 22px}
+  .offers.solo .tier:nth-child(2){border:2px solid var(--ink);background:var(--panel)}
+  .offers.solo .tier-top{align-items:center;gap:6px 9px}
+  .offers.solo .tier-name{order:1;font-family:"Spline Sans Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+  .offers.solo .tier-turn{order:2;background:var(--green-soft);color:var(--green);padding:3px 8px;border-radius:999px}
+  .offers.solo .tier-price{order:3;flex-basis:100%;font-size:46px;margin:10px 0 4px}
+  .offers.solo .tier p{font-size:14.5px;margin-top:8px}
+  @media(min-width:820px){.offers.solo .tiers{grid-template-columns:repeat(3,1fr);gap:14px}.offers.solo .offer .btn{align-self:flex-start}}
   .tier-break{flex-basis:100%;height:0}
   .tier p b{color:var(--ink);font-weight:600}
 
@@ -185,12 +193,12 @@
 <div class="wrap">
   <nav aria-label="Top">
     <div class="wordmark">the build studio<span>.</span></div>
-    <div class="mono">for creators + solopreneurs &middot; via Medbury</div>
+    <div class="mono">for solopreneurs + creators &middot; via Medbury</div>
   </nav>
 
   <header>
     <h1>Your website. <em>Built in days.</em> Priced flat.</h1>
-    <p class="lede">Websites for creators and solopreneurs. <b>No agency retainers, no hourly meters, no scope creep.</b> You see the price, you pick the package, you get the thing. Everything we make is yours: the code, the files, the accounts.</p>
+    <p class="lede">Websites for solopreneurs and creators. <b>No agency retainers, no hourly meters, no scope creep.</b> You see the price, you pick the package, you get the thing. Everything we make is yours: the code, the files, the accounts.</p>
     <div class="hero-cta">
       <a class="btn" href="#offers">See the packages</a>
       <a class="btn ghost" href="mailto:hello@gobuild.studio?subject=Creator%20build%20inquiry%20(via%20Medbury)">Start a build</a>
@@ -219,7 +227,6 @@
 
     <div class="offers solo">
       <article class="offer feature">
-        <span class="tag">Websites</span>
         <h3>Your site, done right</h3>
         <div class="turn">Three tiers, and how fast each goes live. Start anywhere.</div>
         <div class="perk">Medbury readers: 10% off Signature and Storefront</div>
@@ -255,7 +262,7 @@
       </article>
     </div>
 
-    <p class="aside">Something else in mind, like campaign creative or a course? If it's close, we'll scope it on a call. If it isn't, <b>I'll tell you honestly and point you to someone better.</b></p>
+    <p class="aside">Something else in mind? If it's close to one of these, we'll scope it on a call. If it isn't, <b>I'll tell you honestly and point you to someone better.</b></p>
   </section>
 
   <section>
@@ -312,7 +319,7 @@
 
   <footer>
     <span>the build studio &middot; 2026</span>
-    <span>Made for creators and solopreneurs</span>
+    <span>Made for solopreneurs and creators</span>
   </footer>
 </div>
 </body>
