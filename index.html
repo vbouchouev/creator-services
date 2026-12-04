@@ -24,7 +24,9 @@
   .ring svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 60s linear infinite}
   .ring text{font-family:"Spline Sans Mono",monospace;font-size:24px;letter-spacing:.1em;fill:var(--soft);text-transform:uppercase}
   .ring .dot{fill:var(--green)}
-  h1{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:calc(min(88vw,600px) * .075);letter-spacing:-.04em;line-height:1}
+  .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+  .tagline{font-family:"Spline Sans Mono",monospace;font-size:max(12px,calc(min(88vw,600px) * .023));color:var(--soft);letter-spacing:.02em}
+  h1{font-weight:900;font-size:calc(min(88vw,600px) * .075);letter-spacing:-.04em;line-height:1}
   h1 span{color:var(--green)}
   @keyframes spin{to{transform:rotate(360deg)}}
   a{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);
@@ -38,9 +40,9 @@
   <div class="ring">
     <svg viewBox="0 0 600 600" role="img" aria-label="What we build: websites, storefronts, campaigns, courses, brand deals">
       <defs><path id="c" d="M300,300 m-262,0 a262,262 0 1,1 524,0 a262,262 0 1,1 -524,0"/></defs>
-      <text aria-hidden="true"><textPath href="#c" textLength="1640" lengthAdjust="spacing">Websites<tspan class="dot"> ✦ </tspan>Storefronts<tspan class="dot"> ✦ </tspan>Campaigns<tspan class="dot"> ✦ </tspan>Courses<tspan class="dot"> ✦ </tspan>Brand deals<tspan class="dot"> ✦ </tspan></textPath></text>
+      <text aria-hidden="true"><textPath href="#c" textLength="1640" lengthAdjust="spacing">Websites<tspan class="dot"> ✦ </tspan>Storefronts<tspan class="dot"> ✦ </tspan>Campaigns<tspan class="dot"> ✦ </tspan>Courses<tspan class="dot"> ✦ </tspan>Brand deals<tspan class="dot"> ✦ </tspan></textPath></text>
     </svg>
-    <h1>the build studio<span>.</span></h1>
+    <div class="mid"><h1>the build studio<span>.</span></h1><p class="tagline">for solopreneurs + creators</p></div>
   </div>
   <a href="mailto:hello@gobuild.studio?subject=Hello">Contact us</a>
 </body>
