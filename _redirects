@@ -1,3 +1,6 @@
+# One address: the netlify.app subdomain forwards to the real domain.
+https://creator-build-studio.netlify.app/* https://gobuild.studio/:splat 301!
+
 # Stack (creator deals tool): page and API are hosted on pluscare.so, served here.
 /stack       https://pluscare.so/stack       200
 /stack-api   https://pluscare.so/stack-api   200
