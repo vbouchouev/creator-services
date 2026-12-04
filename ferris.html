@@ -31,15 +31,15 @@
     background:#fff;color:var(--ink);box-shadow:0 3px 0 var(--ink)}
   .car:nth-child(2) span{background:#F1F7CF}
   .car:nth-child(3) span{background:#E3EDE5}
-  .car:nth-child(4) span{background:#EFE6D5}
-  .car:nth-child(5) span{background:#F3E1D8}
-  @media(max-width:520px){.ring{aspect-ratio:1/.9}.car span{padding:.5em .8em;letter-spacing:.04em}.ring h1{font-size:calc(var(--W) * .055)}}
+  .car:nth-child(4) span{background:#F8FBE6}
+  .car:nth-child(5) span{background:#D6E5DA}
+  @media(max-width:520px){.ring{aspect-ratio:1/1.05}.car span{padding:.45em .7em;letter-spacing:.03em}.ring h1{font-size:calc(var(--W) * .095);line-height:.95}.ring h1 .br{display:block}.tagline{max-width:10em;line-height:1.35}}
   .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
   .tagline{font-family:"Spline Sans Mono",monospace;font-size:max(12px,calc(min(88vw,600px) * .023));color:var(--soft);letter-spacing:.02em}
   h1{font-weight:900;font-size:calc(min(88vw,600px) * .075);letter-spacing:-.04em;line-height:1}
   h1 span{color:var(--green)}
   @keyframes spin{to{transform:rotate(360deg)}}
-  a{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);
+  a{margin-top:28px;display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);
     font-weight:500;font-size:16px;text-decoration:none;transition:transform .15s ease}
   a:hover{transform:translateY(-2px)}
   a:focus-visible{outline:3px solid var(--green);outline-offset:4px}
@@ -49,7 +49,7 @@
 <body>
   <div class="ring" id="ring" role="img" aria-label="What we build: websites, storefronts, campaigns, courses, brand deals">
     <div class="wheel" aria-hidden="true"><div class="car"><i><span>Websites</span></i></div><div class="car"><i><span>Storefronts</span></i></div><div class="car"><i><span>Campaigns</span></i></div><div class="car"><i><span>Courses</span></i></div><div class="car"><i><span>Brand deals</span></i></div></div>
-    <div class="mid"><h1>the build studio<span>.</span></h1><p class="tagline">for solopreneurs + creators</p></div>
+    <div class="mid"><h1>the build <span class="br"></span>studio<span>.</span></h1><p class="tagline">for solopreneurs + creators</p></div>
   </div>
   <a href="mailto:hello@gobuild.studio?subject=Hello">Contact us</a>
 <script>
@@ -58,7 +58,7 @@
   var still=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches, t0=performance.now();
   function frame(now){
     var w=ring.clientWidth, h=ring.clientHeight, narrow=w<460;
-    var rx=w*(narrow?.37:.46), ry=h*(narrow?.40:.42);
+    var rx=w*(narrow?.40:.46), ry=h*(narrow?.42:.42);
     var base=still?0:(now-t0)/60000*2*Math.PI;
     cars.forEach(function(c,i){var a=-Math.PI/2+base+i*2*Math.PI/cars.length;
       c.style.transform="translate("+(rx*Math.cos(a)).toFixed(1)+"px,"+(ry*Math.sin(a)).toFixed(1)+"px)";});
